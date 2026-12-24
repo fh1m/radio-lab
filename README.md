@@ -10,7 +10,7 @@ So in September 2026 I plugged one in, in Dhaka, tried a few places on the dial,
 127 128 126 128 129 127 127 125 128 128 126 129 ...
 ```
 
-Then I forgot about them. In December I went back to see whether there was anything in there.
+Then I forgot about them. In December I set a coding agent on them, to see whether there was anything in there.
 
 ## There was a radio station
 
@@ -37,9 +37,9 @@ It should be at 19,000.000 Hz and I measure 19,000.026.
 If the station's perfect, this dongle's clock is 1.4 parts in a million slow.
 ```
 
-That's a watch losing about four seconds a month. A second recording, made separately, says 1.8. **I'd measured a clock to a couple of parts in a million, using somebody else's music.**
+That's a watch losing about four seconds a month. A second recording, made separately, says 1.8. **That's a clock, measured to a couple of parts in a million with somebody else's music.**
 
-Then I tried the station at 88.0, and it says I'm 27 parts in a million *fast*. Same dongle, same day. They can't both be right, so at least one of the stations is a fraction of a hertz out. The rules let them be out by two, so nobody's in trouble.
+Then there's the station at 88.0, which says I'm 27 parts in a million *fast*. Same dongle, same day. They can't both be right, so at least one of the stations is a fraction of a hertz out. The rules let them be out by two, so nobody's in trouble.
 
 > One clock tells you the time. Two clocks tell you how much to believe them.
 
@@ -57,6 +57,7 @@ If you've got an RTL-SDR, record with `rtl_sdr -f 100000000 -s 1024000 -n 614400
 
 ## Being honest
 
+- **Who did what.** The recordings and the live analyser are mine, from September 2026. `pilot.py`, the pretend station and the sums were a coding agent (Claude), in December.
 - **"If the station's perfect" is doing some work in that sentence.** I'm trusting that the one at 100.0 is. I haven't got a better clock to check it with.
 - **I recorded far too quietly.** In that nineteen seconds the numbers only go from 114 to 141, out of a possible 0 to 255. It's like photographing somebody across a field and then zooming in. It still worked, which says more about FM than about me.
 - **Another recording at 100.0 has no station in it at all.** Same place on the dial. I didn't write down what I'd changed, so I'll never know.
