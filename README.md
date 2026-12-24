@@ -14,7 +14,7 @@ Then I forgot about them. In December I went back to see whether there was anyth
 
 ## There was a radio station
 
-![The spectrum: speech on the left, a sharp spike at 19 thousand, and a mirrored pair of bumps round 38 thousand](docs/img/station.png)
+![The spectrum: sound on the left, a sharp spike at 19 thousand, and a mirrored pair of bumps round 38 thousand](docs/img/station.png)
 
 That's 100.0 MHz, for nineteen seconds.
 
