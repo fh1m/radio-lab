@@ -57,7 +57,7 @@ If you've got an RTL-SDR, record with `rtl_sdr -f 100000000 -s 1024000 -n 614400
 
 ## Being honest
 
-- **Who did what.** The recordings and the live analyser are mine, from September 2026. `pilot.py`, the pretend station and the sums were a coding agent (Claude), in December.
+- **Who did what.** The recordings and the live analyser are mine, from September 2026. `pilot.py`, the pretend station and the sums were a coding agent, in December.
 - **"If the station's perfect" is doing some work in that sentence.** I'm trusting that the one at 100.0 is. I haven't got a better clock to check it with.
 - **I recorded far too quietly.** In that nineteen seconds the numbers only go from 114 to 141, out of a possible 0 to 255. It's like photographing somebody across a field and then zooming in. It still worked, which says more about FM than about me.
 - **Another recording at 100.0 has no station in it at all.** Same place on the dial. I didn't write down what I'd changed, so I'll never know.
